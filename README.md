@@ -16,3 +16,9 @@ Data analysis of the project extensively uses Exploratory Data Analysis methods.
 Data Inspection
 
 This part explores the dataset to understand key aspects such as the size, shape, number of columns and rows, missing values, and inconsistent unique characters.
+
+Findings 
+
+Here are the findings [Presentation.pdf](https://github.com/user-attachments/files/24287266/Presentation.pdf)
+
+
