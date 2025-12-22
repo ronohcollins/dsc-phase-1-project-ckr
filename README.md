@@ -19,8 +19,8 @@ This part explores the dataset to understand key aspects such as the size, shape
 
 Findings 
 
-Here are the findings [Presentation.pdf]
+Here are the findings [Presentation.pdf](https://github.com/user-attachments/files/24287266/Presentation.pdf),
 
-(https://github.com/user-attachments/files/24287266/Presentation.pdf),https://public.tableau.com/views/Book2_17663120735140/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/Book2_17663120735140/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 
